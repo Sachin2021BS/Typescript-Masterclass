@@ -1,4 +1,4 @@
-// How to create a copay of an Array
+// How to create a copy of an Array
 
 let data : number[] =[1, 2, 3, 4, 5]
 let x = data;
