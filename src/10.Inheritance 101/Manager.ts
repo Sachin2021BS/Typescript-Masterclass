@@ -16,6 +16,16 @@ class Manager extends Employee{
     public set teamSize(teamSize: number){
         this._teamSize = teamSize
     }
+
+    printDetials():void{
+        super.printDetials()
+        console.log('Manager Team Size'.toUpperCase(),this._teamSize);
+        
+    }
+
+    public claculateBonus(): number {
+        return this.salary*0.20
+    }
 }
 
 export {

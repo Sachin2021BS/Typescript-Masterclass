@@ -10,12 +10,12 @@ class Developer extends Employee{
     }
     
     printDetials():void{
-        console.log('Developer Information'.toUpperCase());
-        console.log('Developer Name'.toUpperCase(), this.name);
-        console.log('Developer Name'.toUpperCase(), this.id);
-        console.log('Developer Name'.toUpperCase(), this.salary);
+        super.printDetials()
         console.log('Developer Skills'.toUpperCase(),this._skills);
         
+    }
+    public claculateBonus(): number {
+        return this.salary*0.10
     }
 }
 

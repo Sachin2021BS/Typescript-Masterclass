@@ -1,4 +1,4 @@
-class Employee {
+abstract class Employee {
      private _id: number
     private _name: string
     private _salary: number
@@ -34,6 +34,17 @@ class Employee {
     public set name(name:string){
         this._name = name
     }
+
+     // Method Overriding - Child class and Parent class have same method
+    printDetials():void{
+        console.log('Employee Information'.toUpperCase());
+        console.log('Employee Name'.toUpperCase(), this.name);
+        console.log('Employee Name'.toUpperCase(), this.id);
+        console.log('Employee Name'.toUpperCase(), this.salary);
+        
+    }
+
+    public abstract claculateBonus():number
 }
 
 export {
